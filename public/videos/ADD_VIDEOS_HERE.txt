@@ -1,0 +1,2 @@
+Drop your hotspot videos in this folder (e.g. kitchen.mp4, living-room.mp4).
+

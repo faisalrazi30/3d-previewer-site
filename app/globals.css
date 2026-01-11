@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background: radial-gradient(1200px 600px at 30% 20%, rgba(79, 70, 229, 0.25), transparent 60%),
+    radial-gradient(900px 500px at 70% 10%, rgba(16, 185, 129, 0.18), transparent 55%),
+    radial-gradient(1000px 700px at 50% 80%, rgba(236, 72, 153, 0.14), transparent 60%),
+    #070a12;
+  color: white;
+}
+
